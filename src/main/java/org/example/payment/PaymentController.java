@@ -13,6 +13,7 @@ public class PaymentController {
 
         PaymentResult declined = paymentService.processPayment(PaymentService.DECLINED_TEST_CARD, 50.00);
         System.out.println("Declined payment -> " + declined);
+        System.out.println("Hello");
 
         try {
             paymentService.processPayment("4111111111111111", -10.00);
