@@ -8,7 +8,7 @@ public class PaymentController {
     public static void main(String[] args) {
         PaymentService paymentService = new PaymentService();
 
-        PaymentResult successful = paymentService.processPayment("4111111111111111", 100.00);
+        PaymentResult successful = paymentService.processPayment("4111111111", 100.00);
         System.out.println("Successful payment -> " + successful);
 
         PaymentResult declined = paymentService.processPayment(PaymentService.DECLINED_TEST_CARD, 50.00);
